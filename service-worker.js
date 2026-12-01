@@ -1,5 +1,5 @@
 
-const CACHE_NAME = "workout-cues-v1";
+const CACHE_NAME = "workout-cues-v3";
 
 const APP_FILES = [
     "./",
